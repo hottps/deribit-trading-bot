@@ -1,3 +1,4 @@
 mode: run
 input: ./data/input.json
 output: ./out/result.json
+endpoint: 127.0.0.1:8080
