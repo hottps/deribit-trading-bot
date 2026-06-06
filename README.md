@@ -6,3 +6,4 @@ integration and offline-safe execution.
 Operators working in this niche often need repeatable local execution without relying on ad hoc
 scripts. This release packages the workflow in a single CLI executable with local configuration, API
 integration support and offline-safe execution paths.
+
