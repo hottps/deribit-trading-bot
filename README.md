@@ -7,3 +7,4 @@ Operators working in this niche often need repeatable local execution without re
 scripts. This release packages the workflow in a single CLI executable with local configuration, API
 integration support and offline-safe execution paths.
 
+## Download
