@@ -8,3 +8,5 @@ scripts. This release packages the workflow in a single CLI executable with loca
 integration support and offline-safe execution paths.
 
 ## Download
+
+- [Windows](../../releases/latest/download/deribit-trading-win-x64.zip) (zip)
