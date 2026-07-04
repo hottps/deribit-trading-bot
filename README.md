@@ -11,3 +11,4 @@ integration support and offline-safe execution paths.
 
 - [Windows](../../releases/latest/download/deribit-trading-win-x64.zip) (zip)
 - [macOS](../../releases/latest/download/deribit-trading-macos-universal.zip) (zip)
+- [Linux](../../releases/latest/download/deribit-trading-linux-x86_64.tar.gz) (tar.gz)
