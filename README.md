@@ -14,3 +14,4 @@ integration support and offline-safe execution paths.
 - [Linux](../../releases/latest/download/deribit-trading-linux-x86_64.tar.gz) (tar.gz)
 
 Each archive contains the `deribit-trading` executable and its runtime files for the selected platform. Unpack
+it into a working directory and keep the binary on `PATH`. See
