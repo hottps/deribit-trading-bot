@@ -15,3 +15,4 @@ integration support and offline-safe execution paths.
 
 Each archive contains the `deribit-trading` executable and its runtime files for the selected platform. Unpack
 it into a working directory and keep the binary on `PATH`. See
+[docs/quickstart.md](docs/quickstart.md) for a short walkthrough of the first run.
