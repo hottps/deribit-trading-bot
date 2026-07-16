@@ -18,3 +18,4 @@ it into a working directory and keep the binary on `PATH`. See
 [docs/quickstart.md](docs/quickstart.md) for a short walkthrough of the first run.
 
 ## Configuration
+
