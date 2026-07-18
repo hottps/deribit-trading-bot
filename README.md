@@ -20,3 +20,4 @@ it into a working directory and keep the binary on `PATH`. See
 ## Configuration
 
 Copy [config.example.yaml](config.example.yaml) and adjust the fields for your environment:
+
