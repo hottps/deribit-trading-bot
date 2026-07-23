@@ -21,3 +21,5 @@ it into a working directory and keep the binary on `PATH`. See
 
 Copy [config.example.yaml](config.example.yaml) and adjust the fields for your environment:
 
+```yaml
+mode: run
