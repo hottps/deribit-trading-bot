@@ -25,3 +25,5 @@ Copy [config.example.yaml](config.example.yaml) and adjust the fields for your e
 mode: run
 input: ./data/input.json
 output: ./out/result.json
+endpoint: 127.0.0.1:8080
+api_key_env: API_KEY
