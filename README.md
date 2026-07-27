@@ -24,3 +24,4 @@ Copy [config.example.yaml](config.example.yaml) and adjust the fields for your e
 ```yaml
 mode: run
 input: ./data/input.json
+output: ./out/result.json
