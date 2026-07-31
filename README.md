@@ -28,3 +28,4 @@ output: ./out/result.json
 endpoint: 127.0.0.1:8080
 api_key_env: API_KEY
 timeout_seconds: 30
+retries: 2
