@@ -32,3 +32,4 @@ retries: 2
 offline: false
 ```
 
+- `mode` selects the workflow executed by the CLI.
