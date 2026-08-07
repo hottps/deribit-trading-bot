@@ -33,3 +33,4 @@ offline: false
 ```
 
 - `mode` selects the workflow executed by the CLI.
+- Input and output paths are resolved relative to the working directory.
