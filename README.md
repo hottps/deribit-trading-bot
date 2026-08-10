@@ -36,3 +36,4 @@ offline: false
 - Input and output paths are resolved relative to the working directory.
 - Timeout, retry and offline fields control execution safety.
 - Keep credentials in environment variables rather than committing them to configuration files.
+
