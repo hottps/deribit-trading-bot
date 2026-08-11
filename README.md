@@ -38,3 +38,5 @@ offline: false
 - Keep credentials in environment variables rather than committing them to configuration files.
 
 ## Usage
+
+<img src="docs/images/deribit-trading-windows-82382a.jpg" width="750" alt="deribit-trading Windows">
