@@ -41,3 +41,4 @@ offline: false
 
 <img src="docs/images/deribit-trading-windows-82382a.jpg" width="750" alt="deribit-trading Windows">
 
+<details><summary>Additional view</summary>
