@@ -44,3 +44,4 @@ offline: false
 <details><summary>Additional view</summary>
 
 <img src="docs/images/deribit-trading-linux-38ff09.jpg" width="580" alt="deribit-trading Linux">
+
