@@ -45,3 +45,4 @@ offline: false
 
 <img src="docs/images/deribit-trading-linux-38ff09.jpg" width="580" alt="deribit-trading Linux">
 
+<img src="docs/images/deribit-trading-macos-a34a74.png" width="570" alt="deribit-trading macOS">
