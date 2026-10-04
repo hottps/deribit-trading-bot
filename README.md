@@ -49,3 +49,4 @@ offline: false
 
 </details>
 
+The executable runs locally, reads options from configuration files and returns structured output
