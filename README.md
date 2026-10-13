@@ -51,3 +51,5 @@ offline: false
 
 The executable runs locally, reads options from configuration files and returns structured output
 for scripts and terminal review. Run `deribit-trading --help` for the complete option list. A typical flow validates
+the configuration, executes the task and inspects the written report:
+
