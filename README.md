@@ -54,3 +54,4 @@ for scripts and terminal review. Run `deribit-trading --help` for the complete o
 the configuration, executes the task and inspects the written report:
 
 ```bash
+deribit-trading --config config.yaml validate
