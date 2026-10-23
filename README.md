@@ -55,3 +55,4 @@ the configuration, executes the task and inspects the written report:
 
 ```bash
 deribit-trading --config config.yaml validate
+deribit-trading --config config.yaml run
