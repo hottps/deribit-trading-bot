@@ -58,3 +58,4 @@ deribit-trading --config config.yaml validate
 deribit-trading --config config.yaml run
 ```
 
+The screenshots above show the same workflow on Windows, Linux and macOS. See
