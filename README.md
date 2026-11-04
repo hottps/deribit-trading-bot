@@ -60,3 +60,5 @@ deribit-trading --config config.yaml run
 
 The screenshots above show the same workflow on Windows, Linux and macOS. See
 [docs/quickstart.md](docs/quickstart.md) for a shorter walkthrough.
+
+## Output
