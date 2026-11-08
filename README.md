@@ -63,3 +63,4 @@ The screenshots above show the same workflow on Windows, Linux and macOS. See
 
 ## Output
 
+![deribit-trading verification output](docs/images/deribit-trading-view1-18e7f0.webp)
