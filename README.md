@@ -68,3 +68,5 @@ The screenshots above show the same workflow on Windows, Linux and macOS. See
 The command prints a concise run summary, including the selected mode, input source and output path.
 Structured results are written to the configured output file so later steps can parse them without
 scraping terminal text. Inspect the report and exit status before starting a longer unattended run.
+
+## Limitations
