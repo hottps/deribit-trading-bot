@@ -70,3 +70,4 @@ Structured results are written to the configured output file so later steps can 
 scraping terminal text. Inspect the report and exit status before starting a longer unattended run.
 
 ## Limitations
+
