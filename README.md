@@ -71,3 +71,4 @@ scraping terminal text. Inspect the report and exit status before starting a lon
 
 ## Limitations
 
+- Requires local configuration and input files prepared by the operator.
