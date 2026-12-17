@@ -75,3 +75,4 @@ scraping terminal text. Inspect the report and exit status before starting a lon
 - Command flags and output fields follow the bundled help reference.
 - API-backed features depend on reachable endpoints and valid credentials.
 - Review outputs before consuming files in downstream scripts.
+- Distributed under the MIT license; see [LICENSE](LICENSE).
